@@ -1,0 +1,15 @@
+<!--
+  Add this inside your app target's Info.plist (as a sibling of the
+  top-level <dict> keys), ONLY for local development against
+  http://localhost:3000. Remove it once your backend is deployed
+  behind HTTPS — App Store review will flag a blanket ATS exception
+  left in a shipped app.
+
+  In Xcode: select Info.plist → right-click → Open As → Source Code,
+  then paste this block inside the outer <dict>...</dict>.
+-->
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSAllowsLocalNetworking</key>
+    <true/>
+</dict>
